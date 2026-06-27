@@ -1,6 +1,6 @@
 # FlowTasks Widget
 
-**A glassmorphism desktop task widget for Windows — always visible, never in the way.**
+**Native Windows productivity widget with system tray, notifications & auto-start.**
 
 > Personal productivity side project: native-feeling desktop UX, offline-first persistence, and production Windows packaging — built end-to-end with Electron and React.
 
